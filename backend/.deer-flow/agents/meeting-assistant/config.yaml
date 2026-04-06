@@ -1,0 +1,7 @@
+name: meeting-assistant
+description: "Meeting lifecycle assistant: handles calendar events, agenda emails, reminders, meeting minutes, and follow-up scheduling via Apple Calendar and Mail."
+tool_groups:
+  - meeting
+  - web
+skills:
+  - meeting-workflow
